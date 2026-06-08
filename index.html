@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tapy Food - Your favourite food delivery application. Order from the best restaurants near you.">
+    <title>Tapy Food - Food Delivery App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===================== FLOATING FOOD BACKGROUND ===================== -->
+    <div class="floating-food-bg" id="floatingBg">
+        <span class="food-float" style="--delay: 0s; --x: 5%; --size: 2.4rem;">🍛</span>
+        <span class="food-float" style="--delay: 1.2s; --x: 15%; --size: 1.8rem;">🌶️</span>
+        <span class="food-float" style="--delay: 2.5s; --x: 25%; --size: 2rem;">🍕</span>
+        <span class="food-float" style="--delay: 0.8s; --x: 35%; --size: 2.6rem;">🥘</span>
+        <span class="food-float" style="--delay: 3.1s; --x: 45%; --size: 1.6rem;">🧄</span>
+        <span class="food-float" style="--delay: 1.8s; --x: 55%; --size: 2.2rem;">🍗</span>
+        <span class="food-float" style="--delay: 0.3s; --x: 65%; --size: 2rem;">🫓</span>
+        <span class="food-float" style="--delay: 2.8s; --x: 75%; --size: 2.4rem;">🍲</span>
+        <span class="food-float" style="--delay: 1.5s; --x: 85%; --size: 1.8rem;">🥗</span>
+        <span class="food-float" style="--delay: 3.5s; --x: 92%; --size: 2rem;">☕</span>
+        <span class="food-float" style="--delay: 4s; --x: 10%; --size: 1.6rem;">🍰</span>
+        <span class="food-float" style="--delay: 2s; --x: 50%; --size: 2.8rem;">🔥</span>
+        <span class="food-float" style="--delay: 0.5s; --x: 80%; --size: 1.4rem;">🥄</span>
+        <span class="food-float" style="--delay: 3.8s; --x: 30%; --size: 2rem;">🍚</span>
+        <span class="food-float" style="--delay: 1s; --x: 70%; --size: 2.2rem;">🫕</span>
+    </div>
+
+    <!-- ===================== HEADER & NAVIGATION SECTION ===================== -->
+    <header>
+        <div class="brand">
+            <div class="brand-icon">🍴</div>
+            <div>
+                <h1>Tapy Food</h1>
+                <p><em>Delivering Happiness to Your Doorstep</em></p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li class="listitem"><a class="navitem" href="#home">Home</a></li>
+                <li class="listitem"><a class="navitem" href="#about">About</a></li>
+                <li class="listitem"><a class="navitem" href="#best-sellers">Best Sellers</a></li>
+                <li class="listitem"><a class="navitem" href="#best-restaurants">Best Restaurants</a></li>
+                <li class="listitem"><a class="navitem" href="#top-restaurants">Top Restaurants</a></li>
+                <li class="listitem"><a class="navitem" href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <hr>
+    </header>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section id="home" class="hero-section">
+        <div class="hero-banner">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1400&h=500&fit=crop&q=80" alt="Delicious food spread on a table" class="hero-img">
+            <div class="hero-overlay">
+                <h2 class="hero-title">TAPY FOOD</h2>
+                <p class="hero-subtitle">India's #1 Street Food Delivery</p>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <p>
+                Craving something delicious? You have come to the right place! Tapy Food connects you with over
+                <strong>5,000+ restaurants</strong> across <strong>50+ cities</strong> in India. Whether you are in the mood
+                for a piping hot Hyderabadi Biryani, a cheesy Margherita Pizza, authentic South Indian Dosa, or a refreshing
+                Mango Lassi — we have got it all, just a few clicks away.
+            </p>
+            <p>
+                Our platform is trusted by <strong>2 million+ happy customers</strong> who enjoy fast deliveries, exclusive
+                discounts, and a seamless ordering experience every single day. From breakfast to midnight cravings, Tapy Food
+                is here for you <strong>24/7</strong>.
+            </p>
+            <blockquote>
+                <p>"Good food is the foundation of genuine happiness." — Auguste Escoffier</p>
+            </blockquote>
+            <p>
+                <strong>Why choose Tapy Food?</strong>
+            </p>
+            <ul>
+                <li>🚀 Lightning-fast delivery in under 30 minutes</li>
+                <li>💰 Best prices with exclusive app-only coupons</li>
+                <li>⭐ Top-rated restaurants handpicked by our food experts</li>
+                <li>📦 Live order tracking from kitchen to your doorstep</li>
+                <li>🔒 100% secure payments with multiple options</li>
+                <li>🎁 Loyalty rewards — earn points on every order</li>
+            </ul>
+            <div class="hero-actions">
+                <a href="#best-restaurants" class="btn-link">Explore Restaurants</a>
+                <a href="#best-sellers" class="btn-link">View Best Sellers</a>
+            </div>
+        </div>
+        <hr>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section id="about">
+        <h2>About Tapy Food</h2>
+        <p>
+            Founded in 2020, Tapy Food started as a small startup with a big dream — to revolutionize the way India
+            orders food online. What began as a team of 5 passionate foodies has now grown into a workforce of
+            <strong>10,000+ employees</strong>, including delivery partners, tech engineers, and culinary experts
+            working tirelessly to make your food experience unforgettable.
+        </p>
+        <p>
+            We partner directly with restaurant owners to ensure the highest quality standards. Every restaurant on our
+            platform goes through a rigorous <strong>50-point quality check</strong> covering hygiene, taste, packaging,
+            and delivery speed. We believe that every meal should be a celebration, and that is exactly what we deliver
+            — not just food, but joy.
+        </p>
+        <h3>Our Mission</h3>
+        <p>
+            To make high-quality, delicious food accessible to everyone, everywhere, at any time — while empowering
+            local restaurants and creating livelihood opportunities for thousands of delivery partners.
+        </p>
+        <h3>Our Numbers Speak</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Metric</th>
+                    <th>Value</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Cities Served</td>
+                    <td>50+</td>
+                </tr>
+                <tr>
+                    <td>Restaurant Partners</td>
+                    <td>5,000+</td>
+                </tr>
+                <tr>
+                    <td>Happy Customers</td>
+                    <td>2,000,000+</td>
+                </tr>
+                <tr>
+                    <td>Orders Delivered Daily</td>
+                    <td>1,50,000+</td>
+                </tr>
+                <tr>
+                    <td>Delivery Partners</td>
+                    <td>8,000+</td>
+                </tr>
+                <tr>
+                    <td>Average Delivery Time</td>
+                    <td>25 Minutes</td>
+                </tr>
+            </tbody>
+        </table>
+        <hr>
+    </section>
+
+    <!-- ===================== BEST SELLERS SECTION ===================== -->
+    <section id="best-sellers">
+        <h2>🏆 Our Best Sellers</h2>
+        <p>These are the most loved dishes ordered by millions of Tapy Food customers across India. Try them today!</p>
+
+        <div class="cards-grid">
+            <!-- Best Seller Food Item Card 1 -->
+            <article>
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=400&h=280&fit=crop&q=80" alt="Hyderabadi Biryani - A aromatic rice dish with tender meat and spices">
+                </div>
+                <div class="card-body">
+                    <h3>Hyderabadi Dum Biryani</h3>
+                    <p>
+                        A royal dish made with fragrant basmati rice, slow-cooked with tender lamb pieces, saffron strands,
+                        fried onions, and a secret blend of 22 aromatic spices. Served with raita and mirchi ka salan.
+                    </p>
+                    <div class="card-meta">
+                        <span class="price">₹349</span>
+                        <span class="rating">⭐ 4.9/5</span>
+                    </div>
+                    <button>Order Now</button>
+                </div>
+            </article>
+
+            <!-- Best Seller Food Item Card 2 -->
+            <article>
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&h=280&fit=crop&q=80" alt="Margherita Pizza - Classic Italian pizza with fresh mozzarella and basil">
+                </div>
+                <div class="card-body">
+                    <h3>Classic Margherita Pizza</h3>
+                    <p>
+                        Hand-tossed thin crust topped with San Marzano tomato sauce, fresh mozzarella cheese, 
+                        extra virgin olive oil, and aromatic basil leaves. Baked in a wood-fired oven.
+                    </p>
+                    <div class="card-meta">
+                        <span class="price">₹299</span>
+                        <span class="rating">⭐ 4.8/5</span>
+                    </div>
+                    <button>Order Now</button>
+                </div>
+            </article>
+
+            <!-- Best Seller Food Item Card 3 -->
+            <article>
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=400&h=280&fit=crop&q=80" alt="Butter Chicken - Creamy tomato-based curry with tender chicken pieces">
+                </div>
+                <div class="card-body">
+                    <h3>Punjabi Butter Chicken</h3>
+                    <p>
+                        Succulent tandoori chicken pieces simmered in a rich, creamy tomato-based gravy with butter, cream,
+                        kasuri methi, and a blend of Punjabi spices. Best with hot butter naan.
+                    </p>
+                    <div class="card-meta">
+                        <span class="price">₹329</span>
+                        <span class="rating">⭐ 4.9/5</span>
+                    </div>
+                    <button>Order Now</button>
+                </div>
+            </article>
+
+            <!-- Best Seller Food Item Card 4 -->
+            <article>
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1630383249896-424e482df921?w=400&h=280&fit=crop&q=80" alt="Masala Dosa - Crispy South Indian crepe filled with spiced potato filling">
+                </div>
+                <div class="card-body">
+                    <h3>South Indian Masala Dosa</h3>
+                    <p>
+                        A crispy, golden-brown rice and lentil crepe filled with spiced potato masala, served with coconut
+                        chutney, tomato chutney, and sambar. Made fresh on a traditional tawa.
+                    </p>
+                    <div class="card-meta">
+                        <span class="price">₹179</span>
+                        <span class="rating">⭐ 4.7/5</span>
+                    </div>
+                    <button>Order Now</button>
+                </div>
+            </article>
+        </div>
+        <hr>
+    </section>
+
+    <!-- ===================== BEST RESTAURANTS SECTION ===================== -->
+    <section id="best-restaurants">
+        <h2>🍽️ Best Restaurants Near You</h2>
+        <p>
+            Hand-picked by our culinary experts and rated by millions of customers. These restaurants deliver
+            exceptional food with consistent quality, hygiene, and taste.
+        </p>
+
+        <div class="cards-grid">
+            <!-- Restaurant Card 1 -->
+            <article>
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&h=280&fit=crop&q=80" alt="Spice Garden Restaurant">
+                </div>
+                <div class="card-body">
+                    <h3>Spice Garden</h3>
+                    <p class="card-cuisine-tag">North Indian · Mughlai · Tandoor</p>
+                    <p>Award-winning chefs serving authentic Dal Makhani, Paneer Tikka, and hand-pulled Rumali Roti.</p>
+                    <div class="card-meta">
+                        <span class="rating">⭐ 4.8/5</span>
+                        <span class="orders">50,000+ orders</span>
+                    </div>
+                    <button>View Menu</button>
+                </div>
+            </article>
+
+            <!-- Restaurant Card 2 -->
+            <article>
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400&h=280&fit=crop&q=80" alt="Pizza Planet Restaurant">
+                </div>
+                <div class="card-body">
+                    <h3>Pizza Planet</h3>
+                    <p class="card-cuisine-tag">Italian · Continental · Fast Food</p>
+                    <p>Imported Italian flour, San Marzano tomatoes, and wood-fired oven perfection.</p>
+                    <div class="card-meta">
+                        <span class="rating">⭐ 4.7/5</span>
+                        <span class="orders">40,000+ orders</span>
+                    </div>
+                    <button>View Menu</button>
+                </div>
+            </article>
+
+            <!-- Restaurant Card 3 -->
+            <article>
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400&h=280&fit=crop&q=80" alt="Dragon Wok Restaurant">
+                </div>
+                <div class="card-body">
+                    <h3>Dragon Wok</h3>
+                    <p class="card-cuisine-tag">Chinese · Thai · Asian · Street Food</p>
+                    <p>Fiery Szechuan Noodles, crispy Honey Chilli Potatoes, and authentic Thai Green Curry.</p>
+                    <div class="card-meta">
+                        <span class="rating">⭐ 4.5/5</span>
+                        <span class="orders">35,000+ orders</span>
+                    </div>
+                    <button>View Menu</button>
+                </div>
+            </article>
+
+            <!-- Restaurant Card 4 -->
+            <article>
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=400&h=280&fit=crop&q=80" alt="Dosa Express Restaurant">
+                </div>
+                <div class="card-body">
+                    <h3>Dosa Express</h3>
+                    <p class="card-cuisine-tag">South Indian · Kerala · Chettinad</p>
+                    <p>Over 25 varieties of dosas, fluffy idlis, and full Thali meals with unlimited sambar.</p>
+                    <div class="card-meta">
+                        <span class="rating">⭐ 4.9/5</span>
+                        <span class="orders">60,000+ orders</span>
+                    </div>
+                    <button>View Menu</button>
+                </div>
+            </article>
+        </div>
+        <hr>
+    </section>
+
+    <!-- ===================== TOP RESTAURANTS SECTION ===================== -->
+    <section id="top-restaurants">
+        <h2>👑 Top Rated Restaurants</h2>
+        <p>Customer favourites based on food quality, delivery speed, packaging, and overall experience.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Restaurant</th>
+                    <th>Cuisine</th>
+                    <th>Rating</th>
+                    <th>Orders</th>
+                    <th>Delivery</th>
+                    <th>Speciality</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>Dosa Express</td><td>South Indian</td><td>⭐ 4.9</td><td>60,000+</td><td>20 min</td><td>Ghee Roast Dosa</td></tr>
+                <tr><td>2</td><td>Spice Garden</td><td>North Indian</td><td>⭐ 4.8</td><td>50,000+</td><td>25 min</td><td>Dal Makhani</td></tr>
+                <tr><td>3</td><td>Biryani House</td><td>Hyderabadi</td><td>⭐ 4.8</td><td>55,000+</td><td>30 min</td><td>Dum Biryani</td></tr>
+                <tr><td>4</td><td>Pizza Planet</td><td>Italian</td><td>⭐ 4.7</td><td>40,000+</td><td>22 min</td><td>Truffle Pizza</td></tr>
+                <tr><td>5</td><td>Tandoori Nights</td><td>Mughlai</td><td>⭐ 4.7</td><td>38,000+</td><td>28 min</td><td>Galouti Kebab</td></tr>
+                <tr><td>6</td><td>Dragon Wok</td><td>Chinese, Thai</td><td>⭐ 4.5</td><td>35,000+</td><td>32 min</td><td>Szechuan Noodles</td></tr>
+                <tr><td>7</td><td>Cake &amp; Shake</td><td>Desserts</td><td>⭐ 4.6</td><td>28,000+</td><td>18 min</td><td>Chocolate Cake</td></tr>
+                <tr><td>8</td><td>Green Bowl</td><td>Healthy</td><td>⭐ 4.5</td><td>22,000+</td><td>20 min</td><td>Quinoa Bowl</td></tr>
+            </tbody>
+        </table>
+        <hr>
+    </section>
+
+    <!-- ===================== FOOD ITEMS SECTION ===================== -->
+    <section id="food-items">
+        <h2>🍕 Popular Food Items</h2>
+        <p>Freshly prepared by our partner restaurants and delivered hot to your doorstep.</p>
+
+        <div class="cards-grid">
+            <!-- Food Item Card 1 -->
+            <article>
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=400&h=280&fit=crop&q=80" alt="Paneer Tikka">
+                </div>
+                <div class="card-body">
+                    <h3>Smoky Paneer Tikka</h3>
+                    <p class="card-cuisine-tag">Starters · Veg</p>
+                    <p>Juicy cottage cheese marinated in hung curd, grilled over charcoal for irresistible smoky flavour.</p>
+                    <div class="card-meta">
+                        <span class="price">₹249</span>
+                        <span class="rating">⭐ 4.8/5</span>
+                    </div>
+                    <button>Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- Food Item Card 2 -->
+            <article>
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=400&h=280&fit=crop&q=80" alt="Chicken Shawarma">
+                </div>
+                <div class="card-body">
+                    <h3>Loaded Chicken Shawarma</h3>
+                    <p class="card-cuisine-tag">Wraps &amp; Rolls · Non-Veg</p>
+                    <p>Slow-roasted chicken in warm pita with lettuce, tomatoes, garlic toum, and spicy harissa.</p>
+                    <div class="card-meta">
+                        <span class="price">₹199</span>
+                        <span class="rating">⭐ 4.6/5</span>
+                    </div>
+                    <button>Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- Food Item Card 3 -->
+            <article>
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400&h=280&fit=crop&q=80" alt="Chocolate Brownie">
+                </div>
+                <div class="card-body">
+                    <h3>Molten Chocolate Brownie</h3>
+                    <p class="card-cuisine-tag">Desserts · Veg</p>
+                    <p>Dense, fudgy brownie with 72% Belgian dark chocolate, topped with vanilla ice cream.</p>
+                    <div class="card-meta">
+                        <span class="price">₹179</span>
+                        <span class="rating">⭐ 4.9/5</span>
+                    </div>
+                    <button>Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- Food Item Card 4 -->
+            <article>
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=280&fit=crop&q=80" alt="Cold Coffee">
+                </div>
+                <div class="card-body">
+                    <h3>Hazelnut Cold Coffee</h3>
+                    <p class="card-cuisine-tag">Beverages · Veg</p>
+                    <p>Freshly brewed Arabica beans blended with hazelnut syrup, vanilla, and whipped cream.</p>
+                    <div class="card-meta">
+                        <span class="price">₹149</span>
+                        <span class="rating">⭐ 4.5/5</span>
+                    </div>
+                    <button>Add to Cart</button>
+                </div>
+            </article>
+        </div>
+        <hr>
+    </section>
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section id="contact">
+        <h2>📞 Contact Us</h2>
+        <p>
+            Have a question or need help with an order? Reach us at
+            <strong>support@tapyfood.com</strong> or call <strong>+91-1800-123-4567</strong> (Toll Free).
+        </p>
+
+        <form action="#" method="post">
+            <fieldset>
+                <legend><strong>Get in Touch</strong></legend>
+                <br>
+                <label for="user-name"><strong>Full Name:</strong></label><br>
+                <input type="text" id="user-name" name="user-name" placeholder="Enter your full name" required>
+                <br><br>
+
+                <label for="user-email"><strong>Email Address:</strong></label><br>
+                <input type="email" id="user-email" name="user-email" placeholder="Enter your email address" required>
+                <br><br>
+
+                <label for="user-mobile"><strong>Mobile Number:</strong></label><br>
+                <input type="tel" id="user-mobile" name="user-mobile" placeholder="Enter your 10-digit mobile number" required>
+                <br><br>
+
+                <label for="user-message"><strong>Message (Optional):</strong></label><br>
+                <textarea id="user-message" name="user-message" placeholder="Write your message here..." rows="5" cols="42"></textarea>
+                <br><br>
+
+                <button type="submit">Submit</button>
+                &nbsp;
+                <button type="reset">Clear Form</button>
+            </fieldset>
+        </form>
+
+        <br>
+        <h3>Our Office Address</h3>
+        <address>
+            <strong>Tapy Food Technologies Pvt. Ltd.</strong><br>
+            3rd Floor, Tower B, Tech Park<br>
+            Hitec City, Hyderabad — 500081<br>
+            Telangana, India<br><br>
+            Phone: <a href="tel:+911800123456">+91-1800-123-4567</a><br>
+            Email: <a href="mailto:support@tapyfood.com">support@tapyfood.com</a>
+        </address>
+        <hr>
+    </section>
+
+    <!-- ===================== FOOTER SECTION ===================== -->
+    <footer>
+        <div class="footer-brand">
+            <div class="brand-icon">🍴</div>
+            <h2>Tapy Food</h2>
+        </div>
+        <p><em>Delivering Happiness to Your Doorstep Since 2020</em></p>
+
+        <h3>Follow Us on Social Media</h3>
+        <p class="social-links">
+            <a href="https://www.linkedin.com" target="_blank" title="LinkedIn">
+                <img class="linkedlogo" src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" width="40" height="40">
+            </a>
+            <a href="https://www.twitter.com" target="_blank" title="Twitter">
+                <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter" width="40" height="40">
+            </a>
+            <a href="https://www.youtube.com" target="_blank" title="YouTube">
+                <img src="https://cdn-icons-png.flaticon.com/512/174/174883.png" alt="YouTube" width="40" height="40">
+            </a>
+            <a href="https://www.instagram.com" target="_blank" title="Instagram">
+                <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram" width="40" height="40">
+            </a>
+        </p>
+
+        <h3>Quick Links</h3>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#best-sellers">Best Sellers</a></li>
+            <li><a href="#best-restaurants">Best Restaurants</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+
+        <h3>Legal</h3>
+        <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms &amp; Conditions</a></li>
+            <li><a href="#">Refund Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+        </ul>
+
+        <hr>
+        <p>
+            <small>
+                &copy; 2024-2026 Tapy Food Technologies Pvt. Ltd. All rights reserved.<br>
+                Made with ❤️ in Hyderabad, India. &nbsp; | &nbsp;
+                CIN: U72200TG2020PTC123456 &nbsp; | &nbsp;
+                FSSAI License No: 13624001000123
+            </small>
+        </p>
+    </footer>
+
+</body>
+</html>
